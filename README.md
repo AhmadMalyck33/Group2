@@ -22,3 +22,5 @@ Jenkins automatic trigger test
 Testing automatic Jenkins build trigger.
 
 Testing GitHub automatic trigger again.
+
+Webhook verification after manual build.
