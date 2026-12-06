@@ -16,3 +16,5 @@ This repository includes a student profile feature.
 ## Workflow
 Create Branch → Develop → Commit → Push → Pull Request → Review → Merge
 
+
+Jenkins automatic trigger test
